@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nine Studio — A Bloom Against Winter</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#201f1b;font:16px Arial,sans-serif}header,footer,main{width:min(88%,1360px);margin:auto}header,footer{display:flex;align-items:center;justify-content:space-between;padding:23px 0}header{border-bottom:1px solid #ccc9c0}footer{border-top:1px solid #ccc9c0;font-size:13px;color:#625f56}strong{font: bold 29px Georgia;letter-spacing:-1.6px}strong i{color:#be3020}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;padding:8px}header button{font-size:14px}main{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:78vh;padding:3vh 0}article{padding:3vw 0 3vw 3vw;z-index:1}small{font: bold 11px Arial;letter-spacing:.18em;color:#a12a1b;text-transform:uppercase}h1{font:normal clamp(46px,5.55vw,88px)/1.02 Georgia,serif;letter-spacing:-.055em;margin:30px 0}h1 i{font-weight:400}p{font:18px/1.65 Georgia,serif;max-width:370px;color:#524f46;margin:0 0 32px}article button{padding:9px 0;border-bottom:1px solid;font-size:14px}figure{margin:0;mix-blend-mode:multiply}img{display:block;width:100%;height:74vh;object-fit:contain;cursor:zoom-in}dialog{padding:0;border:0;max-width:96vw;max-height:96vh}dialog img{height:auto;width:min(94vw,1122px);cursor:zoom-out}dialog::backdrop{background:#181714ce}dialog button{position:fixed;right:4vw;top:4vh;background:white;border-radius:50%;width:44px;height:44px;font-size:23px;box-shadow:0 1px 12px #0002}
+html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}html[lang=zh] h1{font:normal clamp(32px,5vw,80px)/1.3 SimSun,serif;letter-spacing:0}
+@media(max-width:760px){main{display:flex;flex-direction:column;padding:0 0 30px;min-height:auto}figure{order:-1;width:100%}img{height:46vh}article{width:100%;padding:12px 0}h1{margin:15px 0;font-size:clamp(40px,10vw,60px)}p{margin-bottom:16px;font-size:17px}header,footer{padding:15px 0}footer{font-size:11px}}
+</style></head>
+<body><header><strong>Nine Studio<i>.</i></strong><button id="toggle"><span lang="en">中文</span><span lang="zh">English</span></button></header>
+<main><article>
+<small><span lang="en">01 &nbsp; / &nbsp; T-shirt concept</span><span lang="zh">01 &nbsp; / &nbsp; T 恤印花概念</span></small>
+<h1><span lang="en">A Bloom<br><i>Against Winter</i></span><span lang="zh">雪中一抹红</span></h1>
+<p><span lang="en">Snow bends the branch. A single camellia tilts upward, still carrying a little snow on one petal. What I love about this flower is that it opens before the thaw.</span><span lang="zh">积雪压弯了枝条。一朵山茶微微仰起，花瓣上还托着一点雪。我喜欢它，是因为它没等雪化就开了。</span></p>
+<button id="view"><span lang="en">View artwork</span><span lang="zh">放大预览</span>　↗</button></article>
+<figure><img src="bloom.png" alt="A single red camellia on a snow-laden ink branch"></figure></main>
+<footer><span lang="en">Personal study &nbsp; / &nbsp; Digital illustration</span><span lang="zh">个人习作 &nbsp; / &nbsp; 数字插画</span><span>Nine Studio</span></footer>
+<dialog><button aria-label="Close">×</button><img src="bloom.png" alt="Camellia"></dialog>
+<script>
+const root=document.documentElement,d=document.querySelector('dialog');
+document.querySelector('#toggle').onclick=()=>{root.lang=root.lang==='en'?'zh':'en';document.title=root.lang==='en'?'Nine Studio — A Bloom Against Winter':'Nine Studio — 雪中一抹红'};
+document.querySelector('#view').onclick=document.querySelector('figure img').onclick=()=>{d.showModal();d.scrollTop=0};d.onclick=()=>d.close();
+</script></body></html>
+
+
